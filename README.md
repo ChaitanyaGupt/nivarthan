@@ -4,15 +4,27 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 
 **[Download Nivarthan](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
 
-- **Private:** the app has no internet permission, so your records stay on your phone. They are encrypted.
-- **Budgets and statistics:** see what is left to spend this month, and where your money went.
-- **Your own categories:** add, rename or hide them. The app remembers which one you chose for a shop.
-- **Search:** find any entry, by word, category or way of paying.
+## What it does
+
+- **Quick to use:** type what you bought and the price. The app picks the category, and `upi` or `card` sets how you paid.
+- **Budgets:** set one for the month and one for each category. Home shows what you can still spend each day.
+- **Statistics:** a pie graph of where your money went, a line that compares this month with the last one, and a calendar
+  of the days that cost the most. Tap a colour or a day to see its entries.
+- **Home screen widgets:** start a new expense with one tap, or see what you can spend each day.
 - **Repeating entries:** rent and other regular costs are added every week or month.
+- **Search:** find any entry, by word, category or way of paying.
+- **Your own categories:** add, rename or hide them. The app remembers which one you chose for a shop.
+
+## Private and safe
+
+- **Offline:** the app has no internet permission, so your records stay on your phone. They are encrypted.
 - **App lock:** open with fingerprint, face or phone PIN.
 - **Automatic backup:** a locked copy every night, in a folder you choose.
+
+## Your way
+
 - **English, हिन्दी and मराठी**
-- **Light and dark mode, and several themes**
+- **Light and dark mode, and 7 themes,** or a main colour of your choice
 
 ## Install
 
@@ -21,8 +33,3 @@ You need Android 8 or newer.
 1. Tap the download link above on your phone.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
-
-## Update
-
-Use the same link and install over the old version. Your records stay. Make a backup first in
-**Settings > Make a backup**, and do not remove the old app: removing it deletes your records.
