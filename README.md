@@ -17,7 +17,3 @@ You need Android 8 or newer.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
 
-## Update
-
-Use the same link and install over the old version. Your records stay. Make a backup first in
-**Settings > Make a backup**, and do not remove the old app: removing it deletes your records.
