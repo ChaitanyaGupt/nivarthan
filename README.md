@@ -1,8 +1,8 @@
-# Nivarthan
+# Sanch
 
-A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is saved.
+A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is saved. Sanch used to be called Nivarthan.
 
-**[Download Nivarthan](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
+**[Download Sanch](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
 
 <p>
   <img src="pictures/home.png" width="24%" alt="Home: what you can spend each day, and the last 7 days">
@@ -17,13 +17,13 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
   What you buy often is one tap away.
 - **Budgets:** set one for the month and one for each category, and give any month its own. Home shows what you can still
   spend each day. A new budget starts with what you usually spend, and you can change it.
-- **Statistics:** a pie graph of where your money went, a line that compares this month with the last one, and a calendar
+- **Statistics:** a pie graph of where your money went, with names and percentages, a line that compares this month with the last one, and a calendar
   of the days that cost the most. Tap a colour or a day to see its entries. Look at any month, a year or all your years.
 - **Home screen widgets:** save a usual expense with one tap, without opening the app, or start a new one. Others show what
   you can spend each day, your last 7 days, where your money went and your next repeating expense.
 - **Repeating entries:** rent and other regular costs are added every week or month.
 - **Search:** find any entry, by word, category or way of paying.
-- **Your own categories:** add, rename or hide them. The app remembers which one you chose for a shop.
+- **Your own categories:** add, rename or hide them, and split them into sub categories, such as Groceries under Food. The app remembers which one you chose for a shop.
 
 ## Private and safe
 
@@ -34,6 +34,7 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 ## Your way
 
 - **English, हिन्दी and मराठी**
+- **Two designs:** Original and Modern
 - **Light and dark mode, and 7 themes,** or a main colour of your choice
 
 ## Install
@@ -41,5 +42,5 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 You need Android 8 or newer.
 
 1. Tap the download link above on your phone.
-2. Open the downloaded file. If Android asks, allow your browser to install apps.
+2. Open the downloaded file, `Nivarthan.apk`. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
