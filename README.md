@@ -14,8 +14,9 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 ## What it does
 
 - **Quick to use:** type what you bought and the price. The app picks the category, and `upi` or `card` sets how you paid.
+  What you buy often is one tap away.
 - **Budgets:** set one for the month and one for each category, and give any month its own. Home shows what you can still
-  spend each day.
+  spend each day. A new budget starts with what you usually spend, and you can change it.
 - **Statistics:** a pie graph of where your money went, a line that compares this month with the last one, and a calendar
   of the days that cost the most. Tap a colour or a day to see its entries. Look at any month, a year or all your years.
 - **Home screen widgets:** save a usual expense with one tap, without opening the app, or start a new one. Others show what
