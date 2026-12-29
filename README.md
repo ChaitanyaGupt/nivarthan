@@ -4,6 +4,13 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 
 **[Download Nivarthan](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
 
+<p>
+  <img src="pictures/home.png" width="24%" alt="Home: what you can spend each day">
+  <img src="pictures/pie.png" width="24%" alt="Statistics: a pie graph of where the money went">
+  <img src="pictures/line.png" width="24%" alt="Statistics: this month compared with last month">
+  <img src="pictures/calendar.png" width="24%" alt="Statistics: a calendar of the days that cost the most">
+</p>
+
 ## What it does
 
 - **Quick to use:** type what you bought and the price. The app picks the category, and `upi` or `card` sets how you paid.
