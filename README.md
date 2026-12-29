@@ -5,10 +5,10 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 **[Download Sanch](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
 
 <p>
-  <img src="pictures/home.png" width="24%" alt="Home: what you can spend each day, and the last 7 days">
-  <img src="pictures/budgets.png" width="24%" alt="Budgets: one for the month and one for each category">
-  <img src="pictures/month.png" width="24%" alt="Statistics: a month, with a pie graph of where the money went">
-  <img src="pictures/year.png" width="24%" alt="Statistics: a whole year, with a bar for each month">
+  <img src="pictures/home.png" width="24%" alt="Original design, Home: what you can spend each day, and the last 7 days">
+  <img src="pictures/month.png" width="24%" alt="Original design, Statistics: a pie graph of where the money went, with names and percentages">
+  <img src="pictures/modern-today.png" width="24%" alt="Modern design, Today: a graph of the month, the budget and a box to type in">
+  <img src="pictures/modern-statistics.png" width="24%" alt="Modern design, Statistics: a block for each category, bigger when it cost more">
 </p>
 
 ## What it does
