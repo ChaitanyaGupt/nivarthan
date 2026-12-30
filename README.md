@@ -15,20 +15,24 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 
 - **Quick to use:** type what you bought and the price. The app picks the category, and `upi` or `card` sets how you paid.
   What you buy often is one tap away.
+- **Type the way you talk:** `tea 20, auto 60` adds both, `kal petrol 500 upi` is for yesterday, and
+  `shirt 1000 10% off` is ₹900. Hindi and Marathi also work in English letters. When a price is not clear, the app asks.
 - **Budgets:** set one for the month and one for each category, and give any month its own. Home shows what you can still
   spend each day. A new budget starts with what you usually spend, and you can change it.
 - **Statistics:** a pie graph of where your money went, with names and percentages, a line that compares this month with the last one, and a calendar
   of the days that cost the most. Tap a colour or a day to see its entries. Look at any month, a year or all your years.
+  "How did I pay?" shows what went by cash, bank and card.
 - **Home screen widgets:** save a usual expense with one tap, without opening the app, or start a new one. Others show what
   you can spend each day, your last 7 days, where your money went and your next repeating expense.
 - **Repeating entries:** rent and other regular costs are added every week or month.
 - **Search:** find any entry, by word, category or way of paying.
-- **Your own categories:** add, rename or hide them, and split them into sub categories, such as Groceries under Food. The app remembers which one you chose for a shop.
+- **Your own categories:** add, rename or hide them, and split them into sub categories, such as Groceries under Food. The app remembers which one you chose for a shop, and you can see or remove that in Settings.
 
 ## Private and safe
 
 - **Offline:** the app has no internet permission, so your records stay on your phone. They are encrypted.
 - **App lock:** open with fingerprint, face or phone PIN.
+- **Hide amounts:** tap the eye on Home when someone is looking.
 - **Automatic backup:** a locked copy every night, in a folder you choose.
 
 ## Your way
