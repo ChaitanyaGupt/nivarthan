@@ -5,10 +5,13 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 **[Download Sanch](https://github.com/ChaitanyaGupt/nivarthan/releases/latest/download/Nivarthan.apk)** (always the newest version)
 
 <p>
-  <img src="pictures/home.png" width="24%" alt="Original design, Home: what you can spend each day, and the last 7 days">
-  <img src="pictures/month.png" width="24%" alt="Original design, Statistics: a pie graph of where the money went, with names and percentages">
-  <img src="pictures/modern-today.png" width="24%" alt="Modern design, Today: a graph of the month, the budget and a box to type in">
-  <img src="pictures/modern-statistics.png" width="24%" alt="Modern design, Statistics: a block for each category, bigger when it cost more">
+  <img src="pictures/home.png" width="32%" alt="Original design, Home: what you can spend each day, and the last 7 days">
+  <img src="pictures/add-several.png" width="32%" alt="Original design, Add an expense: three expenses typed at once, one of them with a discount">
+  <img src="pictures/month.png" width="32%" alt="Original design, Statistics: the share of each category, and how you paid">
+  <br>
+  <img src="pictures/modern-today.png" width="32%" alt="Modern design, Today: a graph of the month, the budget, the next bill and a box to type in">
+  <img src="pictures/modern-statistics.png" width="32%" alt="Modern design, Statistics: a block for each category, bigger when it cost more">
+  <img src="pictures/modern-several.png" width="32%" alt="Modern design: three expenses typed at once in the box at the bottom">
 </p>
 
 ## What it does
