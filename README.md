@@ -23,7 +23,7 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 - **Budgets:** set one for the month and one for each category, and give any month its own. Home shows what you can still
   spend each day. A new budget starts with what you usually spend, and you can change it.
 - **Statistics:** a pie graph of where your money went, with names and percentages, a line that compares this month with the last one, and a calendar
-  of the days that cost the most. Tap a colour or a day to see its entries. Look at any month, a year or all your years.
+  of the days that cost the most. Tap a category to see its last months and what changed, or a day to see its entries. Look at any month, a year or all your years.
   "How did I pay?" shows what went by cash, bank and card.
 - **Home screen widgets:** save a usual expense with one tap, without opening the app, or start a new one. Others show what
   you can spend each day, your last 7 days, where your money went and your next repeating expense.
@@ -44,7 +44,7 @@ A simple expense tracker for Android. Type `Tea 20` or `चाय 20`, and it is
 ## Your way
 
 - **English, हिन्दी and मराठी**
-- **Four designs:** Original, Modern, Night and Sky
+- **Three designs:** Sky, Original and Night
 - **Light and dark mode, and 7 themes,** or a main colour of your choice
 
 ## Install
